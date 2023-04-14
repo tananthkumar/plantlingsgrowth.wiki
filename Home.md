@@ -1,4 +1,4 @@
-Welcome to the plantlings growth wiki!
+Welcome to the plantlings growth wiki! This code is for the paper:
 
 
 Paper Title : A NOVEL GAP LAYER MODIFIED CNN MODEL FOR GROWTH PREDICTION OF PALM TREE PLANTLINGS
